@@ -7,9 +7,8 @@
 
 - 📫 How to reach me kumarijyotinayak97@gmail.com
 
-- ⚡ Fun fact a Bsc Forestry graduate Turned IT Professional
-
-
+- ⚡ BSc Forestry graduate transitioning into Data Analytics
+  
 <h3 align="left">Connect with me:</h3>
 <p align="left">
  <a href="https://www.linkedin.com/in/kumari-jyoti-nayak-12884a331/" target="_blank">
